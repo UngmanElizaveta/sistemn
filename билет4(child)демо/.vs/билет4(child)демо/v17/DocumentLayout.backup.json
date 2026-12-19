@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u044D\u043A\u0437 \u0441\u0438\u0441\u0442 \u0434\u0435\u043C\u043E\\\u0431\u0438\u043B\u0435\u04424(child)\u0434\u0435\u043C\u043E\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7847646A-7E04-415B-9216-6E39FE676610}|\u0431\u0438\u043B\u0435\u04424(child)\u0434\u0435\u043C\u043E.vcxproj|D:\\\u044D\u043A\u0437 \u0441\u0438\u0441\u0442 \u0434\u0435\u043C\u043E\\\u0431\u0438\u043B\u0435\u04424(child)\u0434\u0435\u043C\u043E\\\u0431\u0438\u043B\u0435\u04424(child)\u0434\u0435\u043C\u043E.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7847646A-7E04-415B-9216-6E39FE676610}|\u0431\u0438\u043B\u0435\u04424(child)\u0434\u0435\u043C\u043E.vcxproj|solutionrelative:\u0431\u0438\u043B\u0435\u04424(child)\u0434\u0435\u043C\u043E.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "\u0431\u0438\u043B\u0435\u04424(child)\u0434\u0435\u043C\u043E.cpp",
+              "DocumentMoniker": "D:\\\u044D\u043A\u0437 \u0441\u0438\u0441\u0442 \u0434\u0435\u043C\u043E\\\u0431\u0438\u043B\u0435\u04424(child)\u0434\u0435\u043C\u043E\\\u0431\u0438\u043B\u0435\u04424(child)\u0434\u0435\u043C\u043E.cpp",
+              "RelativeDocumentMoniker": "\u0431\u0438\u043B\u0435\u04424(child)\u0434\u0435\u043C\u043E.cpp",
+              "ToolTip": "D:\\\u044D\u043A\u0437 \u0441\u0438\u0441\u0442 \u0434\u0435\u043C\u043E\\\u0431\u0438\u043B\u0435\u04424(child)\u0434\u0435\u043C\u043E\\\u0431\u0438\u043B\u0435\u04424(child)\u0434\u0435\u043C\u043E.cpp",
+              "RelativeToolTip": "\u0431\u0438\u043B\u0435\u04424(child)\u0434\u0435\u043C\u043E.cpp",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-19T13:14:01.345Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
